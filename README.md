@@ -365,3 +365,7 @@ To stay current:
 [ImageMagick]: https://imagemagick.org/index.php "ImageMagick"
 [mermaid-cli]: https://github.com/mermaid-js/mermaid-cli "Mermaid-cli"
 [Lazy.nvim]: https://github.com/folke/lazy.nvim "Lazy.nvim"
+
+## License
+
+Public domain, see [Unlicense](LICENSE).
