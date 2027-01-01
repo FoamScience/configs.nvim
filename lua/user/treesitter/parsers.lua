@@ -246,7 +246,7 @@ return {
     fish = { url = "https://github.com/ram02z/tree-sitter-fish", revision = "fa2143f5d66a9eb6c007ba9173525ea7aaafe788" },
     foam = {
         url = "https://github.com/FoamScience/tree-sitter-foam",
-        revision = "472c24f11a547820327fb1be565bcfff98ea96a4",
+        revision = "a7e18f5b6edd1e54f19941e8a7d03d503192dbf5",
     },
     forth = {
         url = "https://github.com/AlexanderBrevig/tree-sitter-forth",
